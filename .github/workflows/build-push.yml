@@ -17,9 +17,9 @@ on:
           - stable
           - beta
 
-  # Also build on push to master (for Dockerfile changes)
+  # Also build on push to main (for Dockerfile changes)
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'Dockerfile'
       - 'docker-entrypoint.sh'
